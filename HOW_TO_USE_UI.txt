@@ -1,0 +1,49 @@
+How to add the logo with the app
+================================
+
+Mac
+---
+1. Install FFmpeg.
+2. Double-click "Start Logo App.command".
+3. Chrome opens a local web page.
+4. Use the Browse buttons to choose the videos folder, logo, end slide, music folder, and output folder.
+5. Click Start Processing.
+6. Keep the Terminal window open while the web page is running.
+
+Bundled default assets:
+- Logo: assets/logo.png
+- End slide: assets/end-slide-donor-panel.jpg
+- Music folder: assets/music
+
+Windows
+-------
+1. Install FFmpeg and Python 3.
+2. Double-click "Start Logo App.bat".
+3. A local web page opens.
+4. Enter or choose the videos folder, logo, end slide, music folder, and output folder.
+5. Click Start Processing.
+
+The app creates videos named like this:
+
+Original video name_out.mp4
+
+What the app does
+-----------------
+1. Removes the original video audio.
+2. Adds the logo on top of the video.
+3. Chooses an MP3 that covers the final video length.
+4. Uses each shuffled MP3 for a group of videos, then switches to another MP3.
+5. Adds the end slide for 3 seconds after the video.
+6. Trims the new music to match the final video length.
+7. Automatically adjusts CRF to keep each output below the target file size.
+
+Default settings
+----------------
+Position: top-right
+Logo size: 34% of video width
+Margin: 3.5% of video width
+Quality: CRF 20
+End slide duration: 3 seconds
+Videos per music track: 3
+Auto fit under file size: on
+Max file size: 16 MB

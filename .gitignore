@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+output/
+new out/
+.logo_preview_frames/
+.web_preview/
+
+*.log
+*.tmp
